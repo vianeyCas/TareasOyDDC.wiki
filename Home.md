@@ -1,6 +1,6 @@
 <h1>BITACORA DE CLASE</h1><br>
 <h2>Sesión 1:</h2>
-Materia: Organización y diseño de computadoras<br>
+Materia: **Organización y diseño de computadoras<br>**
 Profesor: Ismael Jiménez <br>
 Rubrica:
 <center>
@@ -10,7 +10,7 @@ Tareas                                 30<br>
  Participación                       10<br>
  Proyecto                              30<br>
  Total                                   100<br>
-</center<h2>Sesión 2:</h2><br>
+</center><h2>Sesión 2:</h2><br>
 ¿Qué es Hardware?
 Es la parte física-tangible de una computadora, son todos aquellos elementos del sistema operativo que pueden ser tocados. El hardware incluye los componentes físicos internos (disco duro, placa madre) y periféricos.<br>
 ¿Qué es Software?
