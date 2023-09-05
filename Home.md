@@ -34,18 +34,24 @@ Son los componentes intangibles que forman parte de los dispositivos y que permi
 * Bocinas  
  * Procesador  
 * Mouse  
-* Memoria Ram  
+* Memoria Ram: Memoria de acceso aleatorio, Almacena información y es volátil  
 * Gabinete  
 * Tarjeta Grafica   
 * Motherboard 
 * fuente de poder    
-* BUSES_controla datos_  
+* BUSES_controla datos_ : Conductores eléctricos que se utilizan para intercambiar información, datos y ordenes, generalmete es utilizado por la ALU,RAM o los registros.Hay dos tipo:_Buses de Control_ ,y _Buses de datos_  
+* ALU: unidad aritmética lógica, se hacen operaciones 
+* Registros: acareo y dirección   
 
-**¿Que es un dispositivo periférico?**   
+**¿Que es un dispositivo periférico?**     
+
+Es todo aquel dispositivo que se conecta a la computadora, generalmente usando puertos USB.  
+
+**Worksation**
+Es una Pc cuyo objetivo es ejecutar aplicaciones especiales para distintas actividades como arquitectura, ingeniería, análisis financiero, investigación, desarrollo y salud, y que necesitan de grandes capacidades de recursos informáticos.De igual manera hace referencia a cualquier equipo informático particularmente desarrollado con el fin de ser usado por una sola persona por vez, lo que significa que toda la capacidad de procesamiento está disponible para el operador.  
 
 
-- Concepto de workstation (Agregas la definicion de workstation)
-- Concepto de servidor (Agregas la definicion de servidor)
+- Concepto de servidor (Agregas la definición de servidor)
 - Muestra de la raspberry pi, sniffercat, huntercat
 - Definicion de lo que es una computadora (Degines una computadora en tus propias palabras o lo que hayas entendido)
 
