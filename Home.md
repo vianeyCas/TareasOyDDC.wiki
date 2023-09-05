@@ -1,22 +1,49 @@
-<h1>BITACORA DE CLASE</h1><br>
-<h2>Sesión 1:</h2>
-Materia: **Organización y diseño de computadoras<br>**
-Profesor: Ismael Jiménez <br>
+# BITACORA DE CLASE
+## **Organización y diseño de computadoras**
+Sesión 1:
+<br>Profesor: Ismael Jiménez <br>
 Rubrica:
-<center>
+> > > > > > Examen     30                     
+> > > > > > Tareas       30  
+>> > > > >  Participación                       10  
+> > > > > >  Proyecto                              30  
+ > > > > > >Total                                   100
 
-Examen                               30<br>
-Tareas                                 30<br>
- Participación                       10<br>
- Proyecto                              30<br>
- Total                                   100<br>
-</center><h2>Sesión 2:</h2><br>
-¿Qué es Hardware?
-Es la parte física-tangible de una computadora, son todos aquellos elementos del sistema operativo que pueden ser tocados. El hardware incluye los componentes físicos internos (disco duro, placa madre) y periféricos.<br>
-¿Qué es Software?
+### Sesión 2:
+***  
+
+**¿Qué es Hardware?**
+Es la parte física-tangible de una computadora, son todos aquellos elementos del sistema operativo que pueden ser tocados. El hardware incluye los componentes físicos internos (disco duro, placa madre) y periféricos.<br>  
+
+**¿Qué es Software?**
 Son los componentes intangibles que forman parte de los dispositivos y que permiten su funcionamiento, también son los programas que dan instrucciones a una computadora para que realice tareas específicas.
+### Partes de una computadora     
+**Listado de clase:** 
+* Adaptador Usb   
+* Microfono   
+* Touchpad   
+* Refrigeracion  
+* Xirt  
+* Liquida  
+* Nic  
+* Tarjeta de audio  
+* VMR  
+* Pad termico  
+* Pantalla   _Salida por default_  
+* Teclado   _Entrada por default_      
+* Bocinas  
+ * Procesador  
+* Mouse  
+* Memoria Ram  
+* Gabinete  
+* Tarjeta Grafica   
+* Motherboard 
+* fuente de poder    
+* BUSES_controla datos_  
 
-- Partes de una computadora (Enlistas las parte de una computadora, hardware, software, perifericos, entrada y salida, etc ...)
+**¿Que es un dispositivo periférico?**   
+
+
 - Concepto de workstation (Agregas la definicion de workstation)
 - Concepto de servidor (Agregas la definicion de servidor)
 - Muestra de la raspberry pi, sniffercat, huntercat
@@ -37,6 +64,3 @@ Sesion 4:
    - Manejo de datos
    - Funciones
 - Lenguajes de programacion compilados e interpretados.
-
-***
-``
