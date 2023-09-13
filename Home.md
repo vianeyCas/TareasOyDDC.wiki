@@ -64,16 +64,19 @@ Los servicios que prestan los servidores son requeridos continuamente y, por tan
 La Raspberry Pi es una computadora de bajo costo y con un tamaño compacto, del porte de una tarjeta de crédito, puede ser conectada a un monitor de computador o un TV, y usarse con un mouse y teclado estándar. Es capaz de hacer la mayoría de las tareas típicas de un computador de escritorio, desde navegar en internet, reproducir videos en alta resolución, manipular documentos de ofimática, hasta reproducir juegos.
   
 **SNIFFECAT**  
-![sniffecat](https://sp-ao.shortpixel.ai/client/to_webp,q_lossy,ret_img,w_1300,h_600/https://electroniccats.com/wp-content/uploads/2021/07/Tienda-CatSniffer-02-1000x600.jpg)  
+![](https://hackster.imgix.net/uploads/attachments/1333075/tienda-catsniffer-02_jpg_copy_QfQb25xsle.jpg?auto=compress%2Cformat&w=740&h=555&fit=max)  
+
 CatSniffer es una placa multiprotocolo y multibanda original diseñada para olfatear y comunicarse con dispositivos IoT (Internet de las cosas). Fue diseñado como una memoria USB altamente portátil que integra la nueva generación de chips TI CC1352, Semtech SX1262 y Microchip SAMD21E17.
 
 Esta placa es una herramienta de auditoría para investigadores de seguridad que analizan la seguridad de IoT. La placa se puede utilizar con diferentes tipos de software, incluidos rastreadores de terceros como  SmartRF Packet Sniffer, Sniffle o incluso puede escribir su propio firmware para sus necesidades de piratería.
 
-Disponibles en pedidos pendientes, la mayoría de los
+**HUNTERCAT  
 
-- Muestra de la raspberry pi, sniffercat, huntercat
-- Definicion de lo que es una computadora (Degines una computadora en tus propias palabras o lo que hayas entendido)
+![](https://netxing.files.wordpress.com/2019/07/sin-ticc81tulo-6-de-13-e1564719454646.jpg?w=816)  
+**¿Que es una compuradora?
 
+  
+  
 Sesion 3:
 - Sistema numerico binario (Aqui pones una breve descripcion de lo que hayas entendido)
 - Sistema numerico decimal (Aqui pones una breve descripcion de lo que hayas entendido)
