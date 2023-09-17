@@ -66,14 +66,15 @@ La Raspberry Pi es una computadora de bajo costo y con un tamaño compacto, del 
   
 **SNIFFECAT**    
 
-![](https://hackster.imgix.net/uploads/attachments/1333075/tienda-catsniffer-02_jpg_copy_QfQb25xsle.jpg?uto=compress%2Cformat&w=740&h=555&fit=max)  
+> > > > ![](https://hackster.imgix.net/uploads/attachments/1333075/tienda-catsniffer-02_jpg_copy_QfQb25xsle.jpg?uto=compress%2Cformat&w=740&h=555&fit=max)  
 
 CatSniffer es una placa multiprotocolo y multibanda original diseñada para olfatear y comunicarse con dispositivos IoT (Internet de las cosas). Fue diseñado como una memoria USB altamente portátil que integra la nueva generación de chips TI CC1352, Semtech SX1262 y Microchip SAMD21E17.
 
 Esta placa es una herramienta de auditoría para investigadores de seguridad que analizan la seguridad de IoT. La placa se puede utilizar con diferentes tipos de software, incluidos rastreadores de terceros como  SmartRF Packet Sniffer, Sniffle o incluso puede escribir su propio firmware para sus necesidades de piratería.
 
-**HUNTERCAT**
-     ![](https://netxing.files.wordpress.com/2019/07/sin-ticc81tulo-6-de-13-e1564719454646.jpg?w=816)
+**HUNTERCAT**   
+
+ > > > > ![](https://netxing.files.wordpress.com/2019/07/sin-ticc81tulo-6-de-13-e1564719454646.jpg?w=816)
         
 **¿Que es una compuradora?**
 
@@ -84,12 +85,13 @@ Esta placa es una herramienta de auditoría para investigadores de seguridad que
 El código binario es lenguaje de computadora básico que se usa para representar de información que utiliza solo dos símbolos: 0 y 1. Estos dos dígitos se llaman bits, donde todo se reduce a decisiones simples: encendido (1) o apagado (0), sí o no. Cada valor en el código binario representa un estado de encendido o apagado en un circuito electrónico, lo que permite a las computadoras procesar y almacenar información de manera eficiente. Es el lenguaje fundamental que las computadoras utilizan para realizar todas sus operaciones.   
 
 
-  ![](https://i.postimg.cc/9fkmhZMm/binario.jpg)      
+> > > > > > ![](https://i.postimg.cc/9fkmhZMm/binario.jpg)        
+
 
 **Sistema numérico Decimal**   
 se refiere a la forma en que se representan y manipulan los números en base 10, similar al sistema que usamos en nuestra vida cotidiana. En este sistema, los números se expresan usando los dígitos del 0 al 9.
 
-  **Conversion binario decimal**
+ **Conversion binario decimal**
 
 
 Ejemplo,binario "10101"   
@@ -147,11 +149,30 @@ Decimal a convertir = 21
 La longitud de la palabra se mide en bits y generalmente es un múltiplo de 8, como 8 bit, 16 bits, 32 bits o 64 bits... La elección de la longitud de la palabra afecta la capacidad de procesamiento y el rendimiento de la CPU, así como la cantidad de datos que puede manejar en una sola operación.  }
 
 **¿Que delimita el tamaño de una palabra?**  
-El tamaño de palabra se refiere al número máximo de bits que una CPU puede procesar a la vez. Una palabra es una pieza de datos de tamaño fijo dictada por la arquitectura del hardware del procesador; arreglado en el sentido de que es el tamaño máximo que el procesador siempre usa, pero variable en el sentido de que los tamaños de palabra varían entre las arquitecturas del procesador, especialmente debido a la generación y el estado de la tecnología.
+El tamaño de palabra se refiere al número máximo de bits que una CPU puede procesar a la vez. Una palabra es una pieza de datos de tamaño fijo dictada por la arquitectura del hardware del procesador; arreglado en el sentido de que es el tamaño máximo que el procesador siempre usa, pero variable en el sentido de que los tamaños de palabra varían entre las arquitecturas del procesador, especialmente debido a la generación y el estado de la tecnología.   
 
-Sesion 4:
-- Introduccion rapida a Python3
-   -  Asignacion
+### Sesión 4:
+***  
+### Introduccion rapida a Python3  
+**Caracteristicas**  
+* _Legibilidad y Simplicidad:_  Utiliza una indentación consistente en lugar de llaves o paréntesis para definir bloques de código, lo que lo hace especialmente legible.
+
+* _Lenguaje Versátil_: Python es un lenguaje versátil que se utiliza en una amplia variedad de aplicaciones, desde desarrollo web hasta análisis de datos, inteligencia artificial, automatización y más.
+
+* _Interpretado:_ Significa que no necesita ser compilado antes de ejecutarse. 
+
+
+* _Amplia Biblioteca Estándar:_ Python incluye una amplia biblioteca estándar que proporciona módulos y funciones predefinidas para realizar muchas tareas comunes, lo que acelera el desarrollo de aplicaciones.
+
+* _Multiplataforma:_ Python es compatible con una variedad de sistemas operativos, lo que lo hace portátil y accesible en múltiples plataformas.
+
+* _Orientado a Objetos:_ Significa que se centra en la creación de objetos que encapsulan datos y funciones relacionadas.
+
+* _Aprendizaje Asequible:_ Python es una excelente opción para principiantes en la programación debido a su sintaxis clara y su enfoque en la legibilidad del código.
+**Variables en Phyton**
+
+**Asignación de valores en Python **  
+
    - Control de flujo
    - Manejo de datos
    - Funciones
