@@ -193,3 +193,20 @@ Las funciones en Python son bloques de código reutilizable que se utilizan para
 **Interpretados**: En los lenguajes interpretados, el código fuente se ejecuta línea por línea por un programa llamado "intérprete". El intérprete traduce y ejecuta el código fuente en tiempo real, sin crear un archivo ejecutable independiente. Ejemplos:Python, JavaScript, Ruby, PHP.  
 
 **Copilados**:  En los lenguajes compilados, el código fuente escrito por el programador se traduce por completo a código máquina o a un código intermedio por un programa llamado "compilador". Este proceso se llama "compilación". El resultado es un archivo binario ejecutable que se puede ejecutar en una computadora sin necesidad de tener el código fuente original.  Ejemplos: C, C++, Rust, Fortran.    
+### Sesión 6:
+***  
+####CONVERSORES
+CONVERSOR DECIMAL-BINARIO ASIGNANDO VALORES
+
+decimal = 100
+binario = ""
+cociente = decimal
+
+While cociente != 1:
+    residuo = cociente % 2
+    cociente = cociente // 2
+    binario = binario + str(residuo)
+    
+binario = binario + str(cociente)
+binario = binario[::-1]
+print (binario)
