@@ -263,8 +263,13 @@ Consiste en organizar y estructurar datos que e hayan recopilado con la finalida
 
 ### Sesión 7:
 ***  
+**Operadores lógicos**
+Los operadores lógicos son elementos clave en el álgebra booleana y se utilizan para realizar operaciones lógicas en valores booleanos (verdadero o falso). Estos operadores se utilizan en la programación, la electrónica digital y la lógica en general para tomar decisiones y evaluar condiciones. Los operadores lógicos más comunes son:   
+_AND_: Representado como "&&" en muchos lenguajes de programación. Devuelve verdadero (True) si ambos operandos son verdaderos; de lo contrario, devuelve falso..
 
+_OR _: Representado como "||" en muchos lenguajes de programación. Devuelve verdadero si al menos uno de los operandos es verdadero; devuelve falso solo si ambos operandos son falsos.  
 
+_NOT_: Representado como "!" en muchos lenguajes de programación. Invierte el valor de su operando. Si el operando es verdadero, devuelve falso; si el operando es falso, devuelve verdadero.
 
 
 
