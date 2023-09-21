@@ -172,8 +172,22 @@ El tamaño de palabra se refiere al número máximo de bits que una CPU puede pr
 **Variables en Phyton**
 
 **Asignación de valores en Python **  
+**Características**   
 
-   - Control de flujo
-   - Manejo de datos
-   - Funciones
+_int_: Almacenan números enteros.     
+_float_: Almacenan números con decimales.  
+_str_: Almacenan texto.    
+_bool_: Almacenan valores de verdad (verdadero o falso).
+_list_: Almacenan secuencias ordenadas de elementos, que pueden ser de diferentes tipos.
+ 
+**Declaración de Variables**  
+ En Python, no es necesario declarar explícitamente el tipo de una variable. Puedes crear una variable simplemente asignándole un valor.  
+
+  **Control de flujo**  
+El control de flujo en Python se refiere a cómo se ejecutan las instrucciones en un programa en función de ciertas condiciones y cómo se toman decisiones en el flujo del programa. Python ofrece varias estructuras de control de flujo que permiten tomar decisiones, repetir acciones y ejecutar diferentes partes de código según condiciones específicas.  _if,for,while,break_
+**Manejo de datos**  
+El manejo de datos en Python es fundamental para cualquier programa. Python proporciona una variedad de estructuras de datos y herramientas para trabajar con datos, manipularlos, almacenarlos y procesarlos.
+ **Funciones**  
+Las funciones en Python son bloques de código reutilizable que se utilizan para realizar una tarea específica. Las funciones son una parte fundamental de la programación en Python y se utilizan para modularizar y organizar el código, lo que facilita el mantenimiento y la reutilización del mismo.  
+
 - Lenguajes de programacion compilados e interpretados.
