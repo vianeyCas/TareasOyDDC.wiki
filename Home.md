@@ -261,14 +261,9 @@ Las funciones en Python son bloques de código reutilizable que se utilizan para
 **Representación de datos**    
 Consiste en organizar y estructurar datos que e hayan recopilado con la finalidad de convertirlos en información, de manera que esta pueda ser utilizada para alcanzar determinado objetivo.    
 
-**Pseudocodigo:**
+### Sesión 7:
+***  
 
-Obtener el binario
-Validar si el carácter == 1
-Elevar al cuadrado a la posición y súmalo al resultado
-Siguiente caracter
-Validar la longitud de la cadena
-Imprimir
 
 
 
