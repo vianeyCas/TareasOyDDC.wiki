@@ -238,7 +238,7 @@ Las funciones en Python son bloques de código reutilizable que se utilizan para
       print (binario)
 
  
- #CONVERSOR BUNARIO-DECIMAL CON VALORES ASIGNADOS
+ **CONVERSOR BUNARIO-DECIMAL CON VALORES ASIGNADOS
 
      binario = "1100100"
      decimal = 0
@@ -250,3 +250,28 @@ Las funciones en Python son bloques de código reutilizable que se utilizan para
              base *= 2
  
     print(decimal)
+
+
+**Tablas de verdad**: Una tabla de verdad es una representación tabular que muestra todas las posibles combinaciones de valores de entrada y sus correspondientes resultados para una función lógica o un circuito lógico. Las tablas de verdad son herramientas fundamentales en la lógica booleana y se utilizan para visualizar y comprender el comportamiento de las funciones lógicas y los circuitos digitales.  
+
+**Circuito integrado**  Es un dispositivo electrónico que contiene una gran cantidad de componentes electrónicos, como transistores, resistencias, condensadores y diodos, integrados en un solo sustrato de silicio o material semiconductor. Estos componentes están conectados de manera intrincada y diseñados para realizar una o varias funciones específicas, como amplificación de señales, procesamiento de datos, almacenamiento de información, o control de circuitos.  
+
+**Algebra boleeana** El álgebra booleana es una rama de la matemática y la lógica que se centra en el estudio y manipulación de expresiones y operaciones que involucran valores booleanos, es decir, valores binarios que pueden tomar solo dos estados: verdadero (True) o falso (False). Fue desarrollada por el matemático y lógico británico George Boole en el siglo XIX y tiene aplicaciones fundamentales en la electrónica digital, la teoría de circuitos, la informática y la lógica en general.
+
+**Representación de datos**    
+Consiste en organizar y estructurar datos que e hayan recopilado con la finalidad de convertirlos en información, de manera que esta pueda ser utilizada para alcanzar determinado objetivo.    
+
+**Pseudocodigo:**
+
+Obtener el binario
+Validar si el carácter == 1
+Elevar al cuadrado a la posición y súmalo al resultado
+Siguiente caracter
+Validar la longitud de la cadena
+Imprimir
+
+
+
+
+
+
