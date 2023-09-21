@@ -195,8 +195,8 @@ Las funciones en Python son bloques de código reutilizable que se utilizan para
 **Copilados**:  En los lenguajes compilados, el código fuente escrito por el programador se traduce por completo a código máquina o a un código intermedio por un programa llamado "compilador". Este proceso se llama "compilación". El resultado es un archivo binario ejecutable que se puede ejecutar en una computadora sin necesidad de tener el código fuente original.  Ejemplos: C, C++, Rust, Fortran.    
 ### Sesión 6:
 ***  
-####CONVERSORES
-CONVERSOR DECIMAL-BINARIO ASIGNANDO VALORES
+#### Conversores
+**CONVERSOR DECIMAL-BINARIO ASIGNANDO VALORES**
 
 decimal = 100
 binario = ""
