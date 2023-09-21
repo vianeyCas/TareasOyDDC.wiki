@@ -198,24 +198,24 @@ Las funciones en Python son bloques de código reutilizable que se utilizan para
 ### Conversores
 **CONVERSOR DECIMAL-BINARIO ASIGNANDO VALORES**
 
-decimal = 100  
-binario = "" 
-cociente = decimal  
+      decimal = 100  
+      binario = "" 
+      cociente = decimal  
 
 
-While cociente != 1:  
+    While cociente != 1:  
 
-    residuo = cociente % 2    
+      residuo = cociente % 2    
 
 
-    cociente = cociente // 2   
+      cociente = cociente // 2   
  
 
-    binario = binario + str(residuo)  
+      binario = binario + str(residuo)  
 
     
-binario = binario + str(cociente)  
+       binario = binario + str(cociente)  
 
-binario = binario[::-1]  
+       binario = binario[::-1]    
 
-print (binario)
+         print (binario)
