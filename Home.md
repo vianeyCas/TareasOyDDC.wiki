@@ -223,8 +223,9 @@ Las funciones en Python son bloques de código reutilizable que se utilizan para
 
 
 **CONVERSOR DECIMAL-BINARIO ASIGNANDO VALORES**
-      decimal=int(input())
-      binario=""
+        
+decimal=int(input())
+        binario=""
        cociente= decimal 
        while cociente !=1:
   
