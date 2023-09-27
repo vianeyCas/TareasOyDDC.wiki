@@ -16,6 +16,9 @@ Rubrica:
 **¿Qué es Hardware?**
 Es la parte física-tangible de una computadora, son todos aquellos elementos del sistema operativo que pueden ser tocados. El hardware incluye los componentes físicos internos (disco duro, placa madre) y periféricos.<br>  
 
+
+Edgar was here
+
 **¿Qué es Software?**
 Son los componentes intangibles que forman parte de los dispositivos y que permiten su funcionamiento, también son los programas que dan instrucciones a una computadora para que realice tareas específicas.
 ### Partes de una computadora     
