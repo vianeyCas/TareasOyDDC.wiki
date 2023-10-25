@@ -47,6 +47,11 @@ Nivel 4: C,C++, JAVA, PHYTON (lenguajes de alto nivel que permiten dar instrucci
 ## MARIO
 ![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/493bcebd-c4c4-4df6-971d-9276b91469d4)  
 
+##INTENTO DE VIBORITA
+
+![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/d4a28de2-41c4-461b-8ec5-d0794c589c12)
+
+
 ## Proyecto: CASITA
 ![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/75fa7b60-b50b-4af6-9c66-fbaaf21c6321)
 
