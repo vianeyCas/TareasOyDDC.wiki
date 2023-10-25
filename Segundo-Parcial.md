@@ -38,6 +38,15 @@ Nivel 4: C,C++, JAVA, PHYTON (lenguajes de alto nivel que permiten dar instrucci
 ##SIERPINSKI
 ![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/6a1816d3-7126-4707-80d3-5f7ad536756f)
 
+##SIERPINSKI 2
+![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/f59d0cce-77c9-490e-adea-65087f276df0)
+
+## CARITA FELIZ
+![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/4bfc916c-cbf3-4162-b054-a2d7986563e5)
+
+## MARIO
+![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/493bcebd-c4c4-4df6-971d-9276b91469d4)
+
 
 
 
