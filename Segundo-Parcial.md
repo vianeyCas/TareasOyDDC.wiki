@@ -9,20 +9,15 @@ Nivel 3: Assembly lenguaje ASM
 Nivel 4: C,C++, JAVA, PHYTON (lenguajes de alto nivel que permiten dar instrucciones a la computadora)
 
 ***
+## BIG SCUARE
+![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/70f71b63-b70f-41c7-a528-0c43504c73a8)  
 
-![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/70f71b63-b70f-41c7-a528-0c43504c73a8)
-`MOV 022 @80 000
-MOV 030 @C0 000
-PIX @80 001 000
-ADD @80 *C0 @80
-ADD @81 001 @81
-JGR 00B @81 -0C
-MOV 000 @81 000
-ADD @C0 001 @C0
-JMP @08 001 001
-000 000 000 000
-000 000 000 000
-000 000 000 000
-000 000 000 000
-001 010 -01 -10
-000 000 000 000`
+## BIG SCUARE 2
+![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/0a5ef451-56ed-4d61-934c-fd595b12a9a4)  
+
+## CHEKEBOARD
+![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/cd01bde3-9c70-44a0-9f98-c8eccd6789cc)  
+
+## CHEKEBOARD 2  
+![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/d0be47e6-911a-4506-8e7b-5a278bb3a794)
+
