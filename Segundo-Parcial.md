@@ -54,6 +54,12 @@ Nivel 4: C,C++, JAVA, PHYTON (lenguajes de alto nivel que permiten dar instrucci
 
 ## Proyecto: CASITA
 ![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/75fa7b60-b50b-4af6-9c66-fbaaf21c6321)
+***
+## Proyecto: TETRIS   
+Como me dijo que mi viborita no era original,trate de hacer un tetris
+
+![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/c71399f1-638f-4706-b561-8034cb495cc3)
+
 
 
 
