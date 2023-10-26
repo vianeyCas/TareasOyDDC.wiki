@@ -65,7 +65,8 @@ Como me dijo que mi viborita no era original,trate de hacer un tetris
 ![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/c71399f1-638f-4706-b561-8034cb495cc3)  
  
 ![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/f1fc0630-95b5-40f9-b55d-65a36991efc9)   
-![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/c7cc637a-9e4b-40af-bb1d-433288123d59)
+![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/c7cc637a-9e4b-40af-bb1d-433288123d59)  
+![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/2e14b9cf-4c73-4593-9cd9-ee6649d65d2e)  
 ![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/92f9e389-3da6-4f93-b405-a419d4365db1)
 
 
