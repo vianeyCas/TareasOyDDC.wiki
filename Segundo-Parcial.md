@@ -56,9 +56,19 @@ Nivel 4: C,C++, JAVA, PHYTON (lenguajes de alto nivel que permiten dar instrucci
 ![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/75fa7b60-b50b-4af6-9c66-fbaaf21c6321)
 ***
 ## Proyecto: TETRIS   
-Como me dijo que mi viborita no era original,trate de hacer un tetris
+Como me dijo que mi viborita no era original,trate de hacer un tetris   
+![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/8163c395-d993-4e37-896f-ed43052eee49)
+  
+![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/c35fae4c-3a95-47b0-a4c6-1da9e8347c30)
+  
 
-![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/c71399f1-638f-4706-b561-8034cb495cc3)
+![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/c71399f1-638f-4706-b561-8034cb495cc3)  
+ 
+![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/f1fc0630-95b5-40f9-b55d-65a36991efc9)   
+![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/c7cc637a-9e4b-40af-bb1d-433288123d59)
+![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/92f9e389-3da6-4f93-b405-a419d4365db1)
+
+
 
 
 
