@@ -10,7 +10,7 @@ Nivel 4: C,C++, JAVA, PHYTON (lenguajes de alto nivel que permiten dar instrucci
 
 ***
 ## BIG SCUARE
-![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/70f71b63-b70f-41c7-a528-0c43504c73a8)  
+![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/20e7ce0b-534b-43cb-97fc-fc70f002b31c)
 
 ## BIG SCUARE 2
 ![image](https://github.com/vianeyCas/TareasOyDDC/assets/142705508/0a5ef451-56ed-4d61-934c-fd595b12a9a4)  
